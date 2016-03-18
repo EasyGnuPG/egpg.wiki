@@ -1,4 +1,4 @@
-Examples of using **egpg**
+Examples:
 
  - [[Basic usage|basic-usage]]
  - [[Manage contacts|manage-contacts]]
@@ -6,3 +6,6 @@ Examples of using **egpg**
  - [[Run GPG commands|run-gpg-commands]]
  - [[Use more than one private keys|multiple-keys]]
  - [[Share key with the network|share-key]]
+
+Customization:
+ - [[How to customize|customization]]
