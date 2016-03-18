@@ -5,3 +5,4 @@ Examples of using **egpg**
  - [[Get the key and contacts from an existing $GNUPGHOME|migrate]]
  - [[Run GPG commands|run-gpg-commands]]
  - [[Use more than one private keys|multiple-keys]]
+ - [[Share key with the network|share-key]]
