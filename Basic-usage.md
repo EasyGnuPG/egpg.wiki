@@ -54,7 +54,7 @@
            or:  egpg key fetch
 
 
-   user@laptop:~$ `egpg key-gen test@example.org "Test User"`
+   user@laptop:~$ `egpg key gen test@example.org "Test User"`
 
     Creating a new key.
 
