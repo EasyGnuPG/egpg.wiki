@@ -165,3 +165,22 @@
 
     gpg: Signature made Thu 17 Mar 2016 04:02:42 PM CET using RSA key ID 0A4DEC7D
     gpg: Good signature from "Test User <test@example.org>"
+
+   user@laptop:~$ `egpg key revoke`
+
+    Revocation will make your current key useless. You'll need
+    to generate a new one. Are you sure about this? [y/N] y
+    gpg: key 71CF0068: "Test User <test@example.org>" revocation certificate imported
+    gpg: Total number processed: 1
+    gpg:    new key revocations: 1
+    gpg: 3 marginal(s) needed, 1 complete(s) needed, PGP trust model
+    gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+    gpg: next trustdb check due at 2017-03-17
+    dasho@MacBookPro:~/test$ egpg key ls
+
+    No valid key found.
+
+    Try first:  egpg key gen
+           or:  egpg key fetch
+
+   user@laptop:~$ `rm -rf ~/.egpg/`
