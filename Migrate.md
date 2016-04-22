@@ -5,7 +5,6 @@
    user@laptop:~$ `egpg init`
 
     mkdir: created directory ‘/home/user/.egpg’
-    mkdir: created directory ‘/home/user/.egpg/.gnupg’
 
     Appended the following lines to '/home/user/.bashrc':
     ---------------8<---------------
@@ -16,17 +15,17 @@
     || ! kill -0 $(cut -d: -f 2 "$EGPG_DIR/.gpg-agent-info") 2>/dev/null
     then
         gpg-agent --daemon --no-grab --quiet \
-            --options "$EGPG_DIR/.gnupg/gpg-agent.conf" \
+            --options "$EGPG_DIR/gpg-agent.conf" \
             --pinentry-program /usr/bin/pinentry \
             --write-env-file "$EGPG_DIR/.gpg-agent-info" > /dev/null
     fi
     ### end egpg config
     --------------->8---------------
     Please realod it to enable the new config:
-        source /home/user/.bashrc
+        source "/home/user/.bashrc"
 
 
-   user@laptop:~$ `source /home/user/.bashrc`
+   user@laptop:~$ `source "/home/user/.bashrc"`
 
    user@laptop:~$ `egpg migrate`
 
