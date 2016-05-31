@@ -14,8 +14,6 @@
 
    Now add these lines to `~/.bashrc`:
 
-    export EGPG_DIR="/home/user/.egpg1"
-    export EGPG_DIR="/home/user/.egpg2"
     alias egpg1='EGPG_DIR="/home/user/.egpg1" egpg'
     alias egpg2='EGPG_DIR="/home/user/.egpg2" egpg'
     export EGPG_DIR="/home/user/.egpg"
