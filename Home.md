@@ -8,7 +8,7 @@ Examples:
  - [[Change the passphrase of the key|gnupg-2.1-change-key-passphrase]]
  - [[Use the default GNUPGHOME|gnupg-2.1-default-gnupghome]]
  - [[Share key with the network|gnupg-2.1-share-key]]
- - [[Keep the sign/cert private key on a dongle (**new**)|gnupg-2.1-key2dongle]]
+ - [[Keep the sign/cert private key on a dongle|gnupg-2.1-key2dongle]]
  - [[Split the key and use a dongle|gnupg-2.1-split-key]]
  - [[Run GPG commands|gnupg-2.1-run-gpg-commands]]
  - [[Use more than one private keys|gnupg-2.1-multiple-keys]]
