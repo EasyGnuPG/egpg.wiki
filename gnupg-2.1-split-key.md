@@ -23,3 +23,17 @@
     Make sure to move the backup out of the PC (for example on the cloud).
     You will need it to recover the key in case that you loose the dongle
     or the PC (but it cannot help you if you loose both of them).
+
+
+   user@laptop:~$ `egpg key recover 155E526BA47364BC.key.089`
+
+   user@laptop:~$ `egpg key join`
+
+   Spliting the key into partial keys makes key management safer and
+   more robust. In case that you loose the dongle the key is not
+   deconspired, because a single partial key is not enough to
+   reconstruct the full key. The same goes for the backup partial key;
+   you can store it on cloud and if somebody manages to get it, they
+   still cannot get your key. Similarly, if you loose the dongle or
+   change the PC, you still can recover the key using the remaining
+   partial key and the backup partial key.
