@@ -1,6 +1,6 @@
 Examples:
 
- - [[Basic usage|basic-usage]]
+ - [[Basic usage|gnupg-2.0-basic-usage]]
  - [[Manage contacts|manage-contacts]]
  - [[Get the key and contacts from an existing $GNUPGHOME|migrate]]
  - [[Change the passphrase of the key|change-key-passphrase]]
