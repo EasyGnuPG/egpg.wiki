@@ -1,6 +1,6 @@
-   user@laptop:~$ `egpg contact search Dashamir`
+   testuser@laptop:~$ `egpg contact search Dashamir`
 
-    gpg: data source: http://schluesselbruecke.de:11371
+    gpg: data source: http://svcs4.riverwillow.net.au:11371
     (1)	Dashamir Hoxha <dashohoxha@gmail.com>
           2048 bit RSA key 562AC309C01D2DBD, created: 2015-12-27, expires: 2020-12-31
     (2)	Dashamir Hoxha <dashohoxha@gmail.com>
@@ -12,14 +12,14 @@
     Keys 1-3 of 3 for "Dashamir".  Enter number(s), N)ext, or Q)uit > 1
 
 
-   user@laptop:~$ `egpg contact ls`
+   testuser@laptop:~$ `egpg contact ls`
 
-    id: 55FA7A73FD847AF1
+    id: 01D532A283DC1CBF
     uid: Test User <test@example.org>
-    fpr: 74E4 1805 1992 F203 E3AB BD88 55FA 7A73 FD84 7AF1 
+    fpr: 4E91 DD0E EDD7 49F2 B6DE D9CE 01D5 32A2 83DC 1CBF 
     trust: ultimate
-    sign: 55FA7A73FD847AF1 2016-05-29 2017-05-29 
-    decr: 63ED1339BF9FFD7B 2016-05-29 2017-05-29 
+    sign: 01D532A283DC1CBF 2016-06-06 2017-06-06 
+    decr: 7BD4B1BE5D76CC0D 2016-06-06 2017-06-06 
 
 
     id: 562AC309C01D2DBD
@@ -29,12 +29,12 @@
     decr: 95B9FAD9DEF9A02A 2015-12-27 2020-12-31 
 
 
-   user@laptop:~$ `egpg contact certify Dashamir`
+   testuser@laptop:~$ `egpg contact certify Dashamir`
 
     Please enter the passphrase to unlock the OpenPGP secret key:
     "Test User <test@example.org>"
-    4096-bit RSA key, ID 55FA7A73FD847AF1,
-    created 2016-05-29.
+    4096-bit RSA key, ID 01D532A283DC1CBF,
+    created 2016-06-06.
 
     Passphrase: 
 
@@ -49,13 +49,14 @@
 
     I have checked this key casually.
 
-   user@laptop:~$ `egpg contact trust Dashamir`
+
+   testuser@laptop:~$ `egpg contact trust Dashamir`
 
     uid: Dashamir Hoxha <dashohoxha@gmail.com>
     trust: marginal
 
 
-   user@laptop:~$ `egpg contact ls Dashamir`
+   testuser@laptop:~$ `egpg contact ls Dashamir`
 
     id: 562AC309C01D2DBD
     uid: Dashamir Hoxha <dashohoxha@gmail.com>
@@ -63,10 +64,10 @@
     trust: marginal
     sign: 562AC309C01D2DBD 2015-12-27 2020-12-31 
     decr: 95B9FAD9DEF9A02A 2015-12-27 2020-12-31 
-    certified by: Test User <test@example.org> (55FA7A73FD847AF1)
+    certified by: Test User <test@example.org> (01D532A283DC1CBF)
 
 
-   user@laptop:~$ `egpg contact rm Dashamir`
+   testuser@laptop:~$ `egpg contact rm Dashamir`
 
     gpg (GnuPG) 2.1.11; Copyright (C) 2016 Free Software Foundation, Inc.
     This is free software: you are free to change and redistribute it.
@@ -75,3 +76,4 @@
     pub  rsa2048/562AC309C01D2DBD 2015-12-27 Dashamir Hoxha <dashohoxha@gmail.com>
 
     Delete this key from the keyring? (y/N) y
+
