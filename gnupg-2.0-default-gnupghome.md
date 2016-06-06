@@ -1,6 +1,6 @@
 ### Use the default GNUPGHOME:
 
-   user@laptop:~$ `egpg default`
+   testuser@laptop:~$ `egpg default`
 
    Afterwards `egpg` will use the directory `~/.gnupg` (or whatever is
    in the environment variable $GNUPGHOME) for the key and contacts.
