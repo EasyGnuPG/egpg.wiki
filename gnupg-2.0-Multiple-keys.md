@@ -6,15 +6,15 @@
    EGPG, one for each key, and they will not mess with each-other.
    Let's see an example of doing this.
 
-   user@laptop:~$ `egpg init ~/.egpg1 <<< n`
+   testuser@laptop:~$ `egpg init ~/.egpg1 <<< n`
 
-   user@laptop:~$ `egpg init ~/.egpg2 <<< n`
+   testuser@laptop:~$ `egpg init ~/.egpg2 <<< n`
 
-   user@laptop:~$ `egpg init ~/.egpg <<< n`
+   testuser@laptop:~$ `egpg init ~/.egpg <<< n`
 
    Now add these lines to `~/.bashrc`:
 
-    export EGPG_DIR="/home/user/.egpg1"
+    export EGPG_DIR="/home/testuser/.egpg1"
     # Does ".gpg-agent-info" exist and points to gpg-agent process accepting signals?
     if ! test -f "$EGPG_DIR/.gpg-agent-info" \
     || ! kill -0 $(cut -d: -f 2 "$EGPG_DIR/.gpg-agent-info") 2>/dev/null
@@ -25,7 +25,7 @@
             --write-env-file "$EGPG_DIR/.gpg-agent-info" > /dev/null
     fi
 
-    export EGPG_DIR="/home/user/.egpg2"
+    export EGPG_DIR="/home/testuser/.egpg2"
     # Does ".gpg-agent-info" exist and points to gpg-agent process accepting signals?
     if ! test -f "$EGPG_DIR/.gpg-agent-info" \
     || ! kill -0 $(cut -d: -f 2 "$EGPG_DIR/.gpg-agent-info") 2>/dev/null
@@ -36,19 +36,19 @@
             --write-env-file "$EGPG_DIR/.gpg-agent-info" > /dev/null
     fi
 
-    alias egpg1='EGPG_DIR="/home/user/.egpg1" egpg'
-    alias egpg2='EGPG_DIR="/home/user/.egpg2" egpg'
-    export EGPG_DIR="/home/user/.egpg"
+    alias egpg1='EGPG_DIR="/home/testuser/.egpg1" egpg'
+    alias egpg2='EGPG_DIR="/home/testuser/.egpg2" egpg'
+    export EGPG_DIR="/home/testuser/.egpg"
 
 
-   user@laptop:~$ `source ~/.bashrc`
+   testuser@laptop:~$ `source ~/.bashrc`
 
-   user@laptop:~$ `egpg`
+   testuser@laptop:~$ `egpg`
 
-    EasyGnuPG v0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.0-1.1    ( https://github.com/dashohoxha/egpg )
 
-    EGPG_DIR="/home/user/.egpg"
-    GNUPGHOME="/home/user/.egpg/.gnupg"
+    EGPG_DIR="/home/testuser/.egpg"
+    GNUPGHOME="/home/testuser/.egpg/.gnupg"
     DONGLE=""
     KEYSERVER="hkp://keys.gnupg.net"
     GPG_AGENT_INFO="/tmp/gpg-1OyoSv/S.gpg-agent:19657:1"
@@ -64,12 +64,12 @@
            or:  egpg key recover
 
 
-   user@laptop:~$ `egpg1`
+   testuser@laptop:~$ `egpg1`
 
-    EasyGnuPG v0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.0-1.1    ( https://github.com/dashohoxha/egpg )
 
-    EGPG_DIR="/home/user/.egpg1"
-    GNUPGHOME="/home/user/.egpg1/.gnupg"
+    EGPG_DIR="/home/testuser/.egpg1"
+    GNUPGHOME="/home/testuser/.egpg1/.gnupg"
     DONGLE=""
     KEYSERVER="hkp://keys.gnupg.net"
     GPG_AGENT_INFO="/tmp/gpg-GzhOIA/S.gpg-agent:19661:1"
@@ -85,12 +85,12 @@
            or:  egpg key recover
 
 
-   user@laptop:~$ `egpg2`
+   testuser@laptop:~$ `egpg2`
 
-    EasyGnuPG v0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.0-1.1    ( https://github.com/dashohoxha/egpg )
 
-    EGPG_DIR="/home/user/.egpg2"
-    GNUPGHOME="/home/user/.egpg2/.gnupg"
+    EGPG_DIR="/home/testuser/.egpg2"
+    GNUPGHOME="/home/testuser/.egpg2/.gnupg"
     DONGLE=""
     KEYSERVER="hkp://keys.gnupg.net"
     GPG_AGENT_INFO="/tmp/gpg-MMUdsA/S.gpg-agent:19663:1"
