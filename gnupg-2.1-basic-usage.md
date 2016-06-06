@@ -1,38 +1,40 @@
-   user@laptop:~$ `rm -rf ~/.egpg/`
+   Some basic usage is demonstrated on the examples below.
 
-   user@laptop:~$ `egpg`
+   testuser@laptop:~$ `rm -rf ~/.egpg/`
 
-    No directory '/home/user/.egpg'
+   testuser@laptop:~$ `egpg`
+
+    No directory '/home/testuser/.egpg'
     Try first: egpg init
 
 
-   user@laptop:~$ `egpg init`
+   testuser@laptop:~$ `egpg init`
 
-    mkdir: created directory '/home/user/.egpg'
+    mkdir: created directory '/home/testuser/.egpg'
 
-    Appended the following lines to '/home/user/.bashrc':
+    Appended the following lines to '/home/testuser/.bashrc':
     ---------------8<---------------
     ### start egpg config
     export GPG_TTY=$(tty)
-    export EGPG_DIR="/home/user/.egpg"
-    #export GNUPGHOME="/home/user/.egpg/.gnupg"
+    export EGPG_DIR="/home/testuser/.egpg"
+    #export GNUPGHOME="/home/testuser/.egpg/.gnupg"
     ### end egpg config
     --------------->8---------------
     Please reload it to enable the new config:
-        source "/home/user/.bashrc"
+        source "/home/testuser/.bashrc"
 
 
-   user@laptop:~$ `source "/home/user/.bashrc"`
+   testuser@laptop:~$ `source "/home/testuser/.bashrc"`
 
-   user@laptop:~$ `egpg`
+   testuser@laptop:~$ `egpg`
 
-    EasyGnuPG 2.1-0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.1-1.0    ( https://github.com/dashohoxha/egpg )
 
-    EGPG_DIR="/home/user/.egpg"
-    GNUPGHOME="/home/user/.egpg/.gnupg"
+    EGPG_DIR="/home/testuser/.egpg"
+    GNUPGHOME="/home/testuser/.egpg/.gnupg"
     DONGLE=""
     KEYSERVER="hkp://keys.gnupg.net"
-    GPG_TTY="/dev/pts/20"
+    GPG_TTY="/dev/pts/18"
     SHARE=no
     DEBUG=no
 
@@ -44,7 +46,7 @@
            or:  egpg key recover
 
 
-   user@laptop:~$ `egpg key gen test@example.org "Test User"`
+   testuser@laptop:~$ `egpg key gen test@example.org "Test User"`
 
     Creating a new key.
 
@@ -52,122 +54,124 @@
     Retype the passphrase of the key: 
     Please enter the passphrase to unlock the OpenPGP secret key:
     "Test User <test@example.org>"
-    4096-bit RSA key, ID 55FA7A73FD847AF1,
-    created 2016-05-29.
+    4096-bit RSA key, ID 01D532A283DC1CBF,
+    created 2016-06-06.
 
     Passphrase: 
 
-    gpg: marginals needed: 3  completes needed: 1  trust model: PGP
-    gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
-    gpg: next trustdb check due at 2016-06-29
-    id: 55FA7A73FD847AF1
+    id: 01D532A283DC1CBF
     uid: Test User <test@example.org>
-    fpr: 74E4 1805 1992 F203 E3AB BD88 55FA 7A73 FD84 7AF1 
+    fpr: 4E91 DD0E EDD7 49F2 B6DE D9CE 01D5 32A2 83DC 1CBF 
     trust: ultimate
-    sign: 55FA7A73FD847AF1 2016-05-29 2016-06-29 
-    decr: 63ED1339BF9FFD7B 2016-05-29 2016-06-29 
+    sign: 01D532A283DC1CBF 2016-06-06 2016-07-06 
+    decr: 7BD4B1BE5D76CC0D 2016-06-06 2016-07-06 
 
     Revocation certificate is at: 
-        "/home/user/.egpg/.gnupg/openpgp-revocs.d/74E418051992F203E3ABBD8855FA7A73FD847AF1.rev"
-        "/home/user/.egpg/.gnupg/openpgp-revocs.d/74E418051992F203E3ABBD8855FA7A73FD847AF1.rev.pdf"
+        "/home/testuser/.egpg/.gnupg/openpgp-revocs.d/4E91DD0EEDD749F2B6DED9CE01D532A283DC1CBF.rev"
+        "/home/testuser/.egpg/.gnupg/openpgp-revocs.d/4E91DD0EEDD749F2B6DED9CE01D532A283DC1CBF.rev.pdf"
 
+   testuser@laptop:~$ `egpg info`
 
-   user@laptop:~$ `egpg info`
+    EasyGnuPG 2.1-1.0    ( https://github.com/dashohoxha/egpg )
 
-    EasyGnuPG 2.1-0.9    ( https://github.com/dashohoxha/egpg )
-
-    EGPG_DIR="/home/user/.egpg"
-    GNUPGHOME="/home/user/.egpg/.gnupg"
+    EGPG_DIR="/home/testuser/.egpg"
+    GNUPGHOME="/home/testuser/.egpg/.gnupg"
     DONGLE=""
     KEYSERVER="hkp://keys.gnupg.net"
-    GPG_TTY="/dev/pts/21"
+    GPG_TTY="/dev/pts/18"
     SHARE=no
     DEBUG=no
 
-    id: 55FA7A73FD847AF1
+    id: 01D532A283DC1CBF
     uid: Test User <test@example.org>
-    fpr: 74E4 1805 1992 F203 E3AB BD88 55FA 7A73 FD84 7AF1 
+    fpr: 4E91 DD0E EDD7 49F2 B6DE D9CE 01D5 32A2 83DC 1CBF 
     trust: ultimate
-    sign: 55FA7A73FD847AF1 2016-05-29 2016-06-29 
-    decr: 63ED1339BF9FFD7B 2016-05-29 2016-06-29 
+    sign: 01D532A283DC1CBF 2016-06-06 2016-07-06 
+    decr: 7BD4B1BE5D76CC0D 2016-06-06 2016-07-06 
 
 
-   user@laptop:~$ `egpg key`
+   testuser@laptop:~$ `egpg key`
 
-    id: 55FA7A73FD847AF1
+    id: 01D532A283DC1CBF
     uid: Test User <test@example.org>
-    fpr: 74E4 1805 1992 F203 E3AB BD88 55FA 7A73 FD84 7AF1 
+    fpr: 4E91 DD0E EDD7 49F2 B6DE D9CE 01D5 32A2 83DC 1CBF 
     trust: ultimate
-    sign: 55FA7A73FD847AF1 2016-05-29 2016-06-29 
-    decr: 63ED1339BF9FFD7B 2016-05-29 2016-06-29 
+    sign: 01D532A283DC1CBF 2016-06-06 2016-07-06 
+    decr: 7BD4B1BE5D76CC0D 2016-06-06 2016-07-06 
 
 
-   user@laptop:~$ `egpg key fpr`
+   testuser@laptop:~$ `egpg key fpr`
 
-    74E4 1805 1992 F203 E3AB BD88 55FA 7A73 FD84 7AF1
-
-
-   user@laptop:~$ `egpg key renew 1 year`
-
-    id: 55FA7A73FD847AF1
-    uid: Test User <test@example.org>
-    fpr: 74E4 1805 1992 F203 E3AB BD88 55FA 7A73 FD84 7AF1 
-    trust: ultimate
-    sign: 55FA7A73FD847AF1 2016-05-29 2017-05-29 
-    decr: 63ED1339BF9FFD7B 2016-05-29 2017-05-29 
+    4E91 DD0E EDD7 49F2 B6DE D9CE 01D5 32A2 83DC 1CBF
 
 
-   user@laptop:~$ `echo "This is a test message." > test.txt`
-
-   user@laptop:~$ `egpg seal test.txt`
+   testuser@laptop:~$ `egpg key renew 1 year`
 
     Please enter the passphrase to unlock the OpenPGP secret key:
     "Test User <test@example.org>"
-    4096-bit RSA key, ID 55FA7A73FD847AF1,
-    created 2016-05-29.
+    4096-bit RSA key, ID 01D532A283DC1CBF,
+    created 2016-06-06.
+
+    Passphrase: 
+
+    id: 01D532A283DC1CBF
+    uid: Test User <test@example.org>
+    fpr: 4E91 DD0E EDD7 49F2 B6DE D9CE 01D5 32A2 83DC 1CBF 
+    trust: ultimate
+    sign: 01D532A283DC1CBF 2016-06-06 2017-06-06 
+    decr: 7BD4B1BE5D76CC0D 2016-06-06 2017-06-06 
+
+
+   testuser@laptop:~$ `echo "This is a test message." > test.txt`
+
+   testuser@laptop:~$ `egpg seal test.txt`
+
+    Please enter the passphrase to unlock the OpenPGP secret key:
+    "Test User <test@example.org>"
+    4096-bit RSA key, ID 01D532A283DC1CBF,
+    created 2016-06-06.
 
     Passphrase: 
 
 
-   user@laptop:~$ `egpg open test.txt.sealed`
+   testuser@laptop:~$ `egpg open test.txt.sealed`
 
-    gpg: keyserver option 'verbose' is unknown
     Please enter the passphrase to unlock the OpenPGP secret key:
     "Test User <test@example.org>"
-    4096-bit RSA key, ID 63ED1339BF9FFD7B,
-    created 2016-05-29 (main key ID 55FA7A73FD847AF1).
+    4096-bit RSA key, ID 7BD4B1BE5D76CC0D,
+    created 2016-06-06 (main key ID 01D532A283DC1CBF).
 
     Passphrase: 
-    gpg: Signature made Sun 29 May 2016 09:26:41 PM CEST
-    gpg:                using RSA key 55FA7A73FD847AF1
+    gpg: Signature made Mon 06 Jun 2016 06:28:52 PM CEST
+    gpg:                using RSA key 01D532A283DC1CBF
     gpg: Good signature from "Test User <test@example.org>" [ultimate]
 
 
-   user@laptop:~$ `egpg sign test.txt`
+   testuser@laptop:~$ `egpg sign test.txt`
 
     Please enter the passphrase to unlock the OpenPGP secret key:
     "Test User <test@example.org>"
-    4096-bit RSA key, ID 55FA7A73FD847AF1,
-    created 2016-05-29.
+    4096-bit RSA key, ID 01D532A283DC1CBF,
+    created 2016-06-06.
 
     Passphrase: 
 
 
-   user@laptop:~$ `egpg verify test.txt.signature`
+   testuser@laptop:~$ `egpg verify test.txt.signature`
 
-    gpg: Signature made Sun 29 May 2016 09:28:22 PM CEST
-    gpg:                using RSA key 55FA7A73FD847AF1
+    gpg: Signature made Mon 06 Jun 2016 06:32:23 PM CEST
+    gpg:                using RSA key 01D532A283DC1CBF
     gpg: Good signature from "Test User <test@example.org>" [ultimate]
 
 
-   user@laptop:~$ `egpg key revoke`
+   testuser@laptop:~$ `egpg key revoke`
 
     Revocation will make your current key useless.
     You'll need to generate a new one.
     Are you sure about this? [y/N] y
 
 
-   user@laptop:~$ `egpg key ls`
+   testuser@laptop:~$ `egpg key ls`
 
     No valid key found.
 
@@ -176,4 +180,4 @@
            or:  egpg key restore
            or:  egpg key recover
 
-   user@laptop:~$ `rm -rf ~/.egpg/`
+   testuser@laptop:~$ `rm -rf ~/.egpg/`
