@@ -1,6 +1,6 @@
 ### Run any gpg command but with the configuration settings of egpg:
 
-   user@laptop:~$ `egpg gpg --list-secret-keys`
+   testuser@laptop:~$ `egpg gpg --list-secret-keys`
 
     /home/user/.egpg/.gnupg/secring.gpg
     ------------------------------------
