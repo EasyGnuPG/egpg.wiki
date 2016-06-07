@@ -6,11 +6,11 @@
    EGPG, one for each key, and they will not mess with each-other.
    Let's see an example of doing this.
 
-   user@laptop:~$ `egpg init ~/.egpg1 <<< n`
+   testuser@laptop:~$ `egpg init ~/.egpg1 <<< n`
 
-   user@laptop:~$ `egpg init ~/.egpg2 <<< n`
+   testuser@laptop:~$ `egpg init ~/.egpg2 <<< n`
 
-   user@laptop:~$ `egpg init ~/.egpg <<< n`
+   testuser@laptop:~$ `egpg init ~/.egpg <<< n`
 
    Now add these lines to `~/.bashrc`:
 
@@ -19,11 +19,11 @@
     export EGPG_DIR="/home/user/.egpg"
 
 
-   user@laptop:~$ `source ~/.bashrc`
+   testuser@laptop:~$ `source ~/.bashrc`
 
-   user@laptop:~$ `egpg`
+   testuser@laptop:~$ `egpg`
 
-    EasyGnuPG 2.1-0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.1-1.0    ( https://github.com/dashohoxha/egpg )
 
     EGPG_DIR="/home/user/.egpg"
     GNUPGHOME="/home/user/.egpg/.gnupg"
@@ -41,9 +41,9 @@
            or:  egpg key recover
 
 
-   user@laptop:~$ `egpg1`
+   testuser@laptop:~$ `egpg1`
 
-    EasyGnuPG 2.1-0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.1-1.0    ( https://github.com/dashohoxha/egpg )
 
     EGPG_DIR="/home/user/.egpg1"
     GNUPGHOME="/home/user/.egpg1/.gnupg"
@@ -61,9 +61,9 @@
            or:  egpg key recover
 
 
-   user@laptop:~$ `egpg2`
+   testuser@laptop:~$ `egpg2`
 
-    EasyGnuPG 2.1-0.9    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.1-1.0    ( https://github.com/dashohoxha/egpg )
 
     EGPG_DIR="/home/user/.egpg2"
     GNUPGHOME="/home/user/.egpg2/.gnupg"
