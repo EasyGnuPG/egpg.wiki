@@ -1,6 +1,6 @@
 ### Keep the sign/cert private key on a dongle
 
-   user@laptop:~$ `egpg key2dongle`
+   testuser@laptop:~$ `egpg key2dongle`
 
     Enter the dongle directory: /media/user/19BA-88F9/
 
@@ -16,7 +16,7 @@
 
    You can move back the signing private key like this:
 
-   user@laptop:~$ `egpg key2dongle --reverse`
+   testuser@laptop:~$ `egpg key2dongle --reverse`
 
     Enter the dongle directory [/media/user/19BA-88F9]: 
 
