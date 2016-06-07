@@ -12,6 +12,7 @@ Examples:
  - [[Split the key and use a dongle|gnupg-2.1-split-key]]
  - [[Run GPG commands|gnupg-2.1-run-gpg-commands]]
  - [[Use more than one private keys|gnupg-2.1-multiple-keys]]
+ - [[Debug|gnupg-2.1-debug]]
 
 Customization:
  - [[How to customize|gnupg-2.1-customization]]
