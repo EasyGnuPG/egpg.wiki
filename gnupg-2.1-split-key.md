@@ -7,7 +7,7 @@
    device). The third partial key is used as a backup, to recover the
    full key in case that the dongle or the computer is lost.
 
-   user@laptop:~$ `egpg key split`
+   testuser@laptop:~$ `egpg key split`
 
     Splitting the key: 155E526BA47364BC
 
@@ -25,9 +25,9 @@
     or the PC (but it cannot help you if you loose both of them).
 
 
-   user@laptop:~$ `egpg key recover 155E526BA47364BC.key.089`
+   testuser@laptop:~$ `egpg key recover 155E526BA47364BC.key.089`
 
-   user@laptop:~$ `egpg key join`
+   testuser@laptop:~$ `egpg key join`
 
    Spliting the key into partial keys makes key management safer and
    more robust. In case that you loose the dongle the key is not
