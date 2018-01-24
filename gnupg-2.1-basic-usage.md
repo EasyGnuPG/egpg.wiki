@@ -1,6 +1,7 @@
    Some basic usage is demonstrated on the examples below.
 
    testuser@laptop:~$ `rm -rf ~/.egpg/`
+   testuser@laptop:~$ `killall -u $USER gpg-agent`
 
    testuser@laptop:~$ `egpg`
 
