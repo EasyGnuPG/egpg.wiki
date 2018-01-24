@@ -2,6 +2,8 @@
 
    testuser@laptop:~$ `rm -rf ~/.egpg/`
 
+   testuser@laptop:~$ `killall -u $USER gpg-agent`
+
    testuser@laptop:~$ `egpg init`
 
     mkdir: created directory '/home/testuser/.egpg'
