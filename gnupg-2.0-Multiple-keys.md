@@ -45,7 +45,7 @@
 
    testuser@laptop:~$ `egpg`
 
-    EasyGnuPG 2.0-1.1    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.0-1.1    ( https://github.com/easygnupg/egpg )
 
     EGPG_DIR="/home/testuser/.egpg"
     GNUPGHOME="/home/testuser/.egpg/.gnupg"
@@ -66,7 +66,7 @@
 
    testuser@laptop:~$ `egpg1`
 
-    EasyGnuPG 2.0-1.1    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.0-1.1    ( https://github.com/easygnupg/egpg )
 
     EGPG_DIR="/home/testuser/.egpg1"
     GNUPGHOME="/home/testuser/.egpg1/.gnupg"
@@ -87,7 +87,7 @@
 
    testuser@laptop:~$ `egpg2`
 
-    EasyGnuPG 2.0-1.1    ( https://github.com/dashohoxha/egpg )
+    EasyGnuPG 2.0-1.1    ( https://github.com/easygnupg/egpg )
 
     EGPG_DIR="/home/testuser/.egpg2"
     GNUPGHOME="/home/testuser/.egpg2/.gnupg"
