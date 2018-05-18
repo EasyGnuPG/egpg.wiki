@@ -69,7 +69,7 @@
 
    testuser@laptop:~$ `egpg contact rm Dashamir`
 
-    gpg (GnuPG) 2.1.11; Copyright (C) 2016 Free Software Foundation, Inc.
+    gpg (GnuPG) 2.2.11; Copyright (C) 2016 Free Software Foundation, Inc.
     This is free software: you are free to change and redistribute it.
     There is NO WARRANTY, to the extent permitted by law.
 
